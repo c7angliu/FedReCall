@@ -1,0 +1,55 @@
+# Local Python / environment artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# External dependencies
+/evaluate/
+
+# Runtime data and outputs
+data/
+datasets/
+models/
+checkpoints/
+cache/
+caches/
+output/
+outputs/
+results/
+logs/
+swanlog/
+*.log
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Internal research material and orchestration
+plan/
+experiments/
+configs/experiments/
+smoke_test_results/
+analysis_artifacts/
+tmp*/
+.tmp*
+*.sh
+*.ps1
+*.bundle
+*.zip
+*.tgz
+*.tar
+*.tar.gz
+
+# Private tools and copied repository metadata
+.claude/
+.codex/
+.agents/
+.vscode/
+.cursor/
+**/.git.backup*/
+**/.git.disabled*/
+*.pem
+*.key
